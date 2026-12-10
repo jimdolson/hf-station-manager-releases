@@ -15,12 +15,13 @@ It works the way that a person would want it to work, not the way an AI thinks a
 
 ## Which installer?
 
-Click a name to download it (version 0.9.195 beta 17).  Both install the same program.  They differ only in which data comes with it:
+Click a name to download it (version 0.9.195 beta 17).  The two Setup installers install the same program and differ only in which data comes with it.  The Update file is for people who already have Station Manager installed:
 
 | Installer | Size | Pick it if… |
 |---|---|---|
 | [`…_fcc-yes_tiles-yes_ants-all.exe`](https://github.com/jimdolson/hf-station-manager-releases/releases/download/v0.9.195-beta-17/K8DDVs_Station_Manager_Setup_0.9.195_fcc-yes_tiles-yes_ants-all.exe) | 1.1 GB | You want everything ready at first start, with no further downloads.  It includes the FCC and Canadian callsign database, the finished map, and the whole antenna library (6,050 patterns) for propagation forecasts. |
 | [`…_fcc-no_tiles-no_ants-min.exe`](https://github.com/jimdolson/hf-station-manager-releases/releases/download/v0.9.195-beta-17/K8DDVs_Station_Manager_Setup_0.9.195_fcc-no_tiles-no_ants-min.exe) | 155 MB | You want the smallest download.  It offers the FCC/Canadian database on first run, then builds the map tiles itself, which takes a while.  It contains only dipoles and EFHW antennas at 20 ft in the antenna library. |
+| [`…_Update_0.9.195.exe`](https://github.com/jimdolson/hf-station-manager-releases/releases/download/v0.9.195-beta-17/K8DDVs_Station_Manager_Update_0.9.195.exe) | 106 MB | You already have Station Manager installed and are just updating: to update the program's executable file only.  Not for new installs. |
 
 `ants-min` means the antenna library holds six antennas: 80, 40 and 20 m dipoles and end-fed half-waves, flat at 20 ft.
 
