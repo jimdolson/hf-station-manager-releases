@@ -28,66 +28,79 @@ Click a name to download it (version 0.9.196 beta 18).  The two Setup installers
 ## Screenshots
 
 ![OPERATE tab](screenshots/01-operate.png)
+
 *The OPERATE tab where you'll probably spend most of your time.*
 
 &nbsp;
 
 ![SSB CONTROLS](screenshots/02-ssb-controls.png)
+
 *Modify SSB characteristics to best handle current band conditions.*
 
 &nbsp;
 
 ![SWR graph for one band](screenshots/03-band-swr.png)
+
 *Analyze your antenna by getting an SWR scan across the band.*
 
 &nbsp;
 
 ![POTA](screenshots/04-pota.png)
+
 *Chase POTA activations and sort by % probability of contact based on a local VOACAP forecast and locate their park on a map.*
 
 &nbsp;
 
 ![PROPAGATION tab](screenshots/05-propagation.png)
+
 *Propagation forecasts to stations, states, countries, grids, and ARRL sections.*
 
 &nbsp;
 
 ![SWR CURVE tab](screenshots/06-swr-curve.png)
+
 *Do more complete antenna analysis by stacking SWR curves for multiple bands.*
 
 &nbsp;
 
 ![WSPR tab](screenshots/07-wspr.png)
+
 *If you have the QRP-Labs QMX, turn your rig into a WSPR transmitter at various power levels.*
 
 &nbsp;
 
 ![QMX CONFIG tab](screenshots/08-qmx-config.png)
+
 *For both the QMX and the FT-891, easily read, change, backup, and restore the various menu settings.*
 
 &nbsp;
 
 ![SETUP > OPERATOR](screenshots/09-setup-operator.png)
+
 *Configure for multiple callsigns and/or locations for shared rigs or multiple locations.*
 
 &nbsp;
 
 ![SETUP > TIME](screenshots/10-setup-time.png)
+
 *Set your PC's time (and date when conditions are good) to WWV for those times when you're way in the boondocks.  Or set it to NTP, GPS, or manually.*
 
 &nbsp;
 
 ![AM BROADCAST](screenshots/11-am-broadcast.png)
+
 *Listen to shortwave or AM Broadcast band stations.  FEMA stations are marked for quick access.*
 
 &nbsp;
 
 ![AUDIO RECORDINGS](screenshots/12-audio-recordings.png)
+
 *Schedule the recording of broadcasts on any frequency so you won't miss your favorite shows, nets, or bulletins (from WWV, W1AW, TTP shows, etc).*
 
 &nbsp;
 
 ![RF Power slider](screenshots/13-rf-power.png)
+
 *You can directly set the output power of your QMX once you've gone through the automatic power calibration into a dummy load.*
 
 &nbsp;
