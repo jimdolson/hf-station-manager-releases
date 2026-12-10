@@ -87,6 +87,11 @@ Click a name to download it (version 0.9.196 beta 18).  The two Setup installers
 
 &nbsp;
 
+![RF Power slider](screenshots/13-rf-power.png)
+*You can directly set the output power of your QMX once you've gone through the automatic power calibration into a dummy load.*
+
+&nbsp;
+
 ## Installing
 
 1. Download one installer: click its name in the table above, or pick it from the [Releases](../../releases) page.
