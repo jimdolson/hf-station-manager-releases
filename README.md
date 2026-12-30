@@ -1,11 +1,11 @@
 # K8DDV's Station Manager — installers
 
-Windows installers for **K8DDV's Station Manager**, a program for operating your QRP-Labs QMX and QMX+, Yaesu FT-891 transceiver, and Xiegu G90 from the PC.  The program is for people who want to make contacts with other stations, not for nerds who want to expose every configurable option that their radio has with an overly busy screen showing the station of everything that their radio can provide a status on.
+Windows installers for **K8DDV's Station Manager**, a program for operating the QRP-Labs QMX and QMX+, Yaesu FT-891, and Xiegu G90 transceiver from your PC.  The program is for people who want to make contacts with other stations, not for nerds who want to expose every configurable option that their radio has with an overly busy screen showing the station of everything that their radio can provide a status on.
 
 **Radios:** QRP Labs QMX / QMX+, Yaesu FT-891, and the Xiegu G90.
 **Needs:** Windows 10 or 11, 64-bit.
 
-This is a **beta** for a few testers.  The installers are on the [Releases](../../releases) page.  Version numbers now start with 0.9 (the earlier 9.0.x betas were renumbered); the first public release will be 1.0.0.
+This is a mature **beta** version.  The installers are on the [Releases](../../releases) page.  Version numbers now start with 0.9; the first public release will be 1.0.0.
 
 ## How it was built
 
